@@ -1,6 +1,6 @@
 # Ondara Chalk for Omarchy
 
-[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **White**
+The **Chalk** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
 (light), with its wallpapers, for [Omarchy](https://omarchy.org).
 
 ![Ondara Chalk](backgrounds/0-linen.png)
@@ -20,11 +20,11 @@ omarchy theme set ondara-chalk
 **Super + Ctrl + Space** steps through its wallpapers, and
 `omarchy theme update` keeps it up to date.
 
-Want all 33 Ondara themes? See
+Want all 34 Ondara themes? See
 [ondara-omarchy](https://github.com/tmac2k/ondara-omarchy).
 
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.8.0,
 which credits the authors of the palettes it adapts.
